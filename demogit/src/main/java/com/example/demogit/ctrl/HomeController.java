@@ -9,7 +9,7 @@ public class HomeController {
 	
 	@GetMapping
 	public String getMethodName(@RequestBody String param) {
-		return "반갑습니다";
+		return "안녕하세요";
 	}
 
 }
